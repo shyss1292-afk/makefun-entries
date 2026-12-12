@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""A one-line, checkable 2027 forecast about Bitcoin and AI agents: a dated, priced prompt-injection loss and the unglamorous signer-enforced cap that follows it."""
+"""One-line 2027 forecast: a dated, priced prompt-injection Bitcoin loss, and the signer-enforced spending cap that follows it."""
 import os
 
 LINE = '65% bet: by Dec 2027 an AI agent publicly loses over $10,000 in Bitcoin to a prompt injection, and the fix is boring — spending caps enforced by the signer, not the prompt.'
